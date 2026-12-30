@@ -1,0 +1,13 @@
+# 不上传参考素材与内部过程文件
+参考/
+任务书.md
+观察.json
+交付.json
+.验收/
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log

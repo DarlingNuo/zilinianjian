@@ -1,0 +1,73 @@
+{
+  "platform": "douyin",
+  "conversations": [
+    {
+      "name": "虚构会话 · 风筝",
+      "messages": [
+        {
+          "send_time": "2024-12-31 23:59",
+          "sender_name": "青禾",
+          "message_type": "文字",
+          "content": "明年见"
+        },
+        {
+          "send_time": "2025-01-01 00:02",
+          "sender_name": "云舟",
+          "message_type": "分享作品",
+          "content": "[分享作品]"
+        },
+        {
+          "send_time": "2025-01-01 00:03",
+          "sender_name": "青禾",
+          "message_type": "文字",
+          "content": "好好笑"
+        },
+        {
+          "send_time": "2025-01-01 00:05",
+          "sender_name": "青禾",
+          "message_type": "作品分享",
+          "content": "[分享作品]"
+        },
+        {
+          "send_time": "2025-01-03 10:00",
+          "sender_name": "云舟",
+          "message_type": "文字",
+          "content": "早安"
+        },
+        {
+          "send_time": "2025-01-03 10:01",
+          "sender_name": "青禾",
+          "message_type": "图片",
+          "content": "[图片]"
+        },
+        {
+          "send_time": "2025-03-03 14:12",
+          "sender_name": "云舟",
+          "message_type": "表情包",
+          "content": "[表情包]"
+        },
+        {
+          "send_time": "2025-03-03 14:13",
+          "sender_name": "系统",
+          "message_type": "系统提示",
+          "content": "系统提示"
+        }
+      ]
+    },
+    {
+      "name": "虚构会话 · 海风",
+      "messages": [
+        {
+          "send_time": "2025-05-03 17:15",
+          "sender_name": "小屿",
+          "content": "今晚一起吃饭吗"
+        },
+        {
+          "send_time": "2025-05-03 17:17",
+          "sender_name": "青禾",
+          "content": "好呀"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "weflow": {
+    "generator": "虚构格式示例"
+  },
+  "session": {
+    "nickname": "虚构会话 · 小溪",
+    "type": "私聊"
+  },
+  "messages": [
+    {
+      "formattedTime": "2025-05-01 09:00:00",
+      "senderDisplayName": "我",
+      "isSend": 1,
+      "type": "文本消息",
+      "content": "去散步吗"
+    },
+    {
+      "formattedTime": "2025-05-01 09:03:00",
+      "senderDisplayName": "小溪",
+      "isSend": 0,
+      "type": "文本消息",
+      "content": "好呀"
+    },
+    {
+      "formattedTime": "2025-05-01 09:04:00",
+      "senderDisplayName": "我",
+      "isSend": 1,
+      "type": "图片消息",
+      "content": "[图片]"
+    },
+    {
+      "formattedTime": "2025-05-02 15:06:00",
+      "senderDisplayName": "小溪",
+      "isSend": 0,
+      "type": "表情消息",
+      "content": "[表情包]"
+    }
+  ]
+}
